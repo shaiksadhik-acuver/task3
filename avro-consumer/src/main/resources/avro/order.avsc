@@ -1,0 +1,25 @@
+
+{
+  "namespace": "com.sadhik.avro_consumer.dto",
+  "type": "record",
+  "name": "Order",
+  "fields": [
+    {
+      "name": "orderId",
+      "type": ["null", "string"],
+      "default": null
+    },
+    { "name": "userId",   "type": ["null", "string"],
+      "default": null
+    },
+    { "name": "status",  "type": ["null", "string"],
+      "default": null
+    },
+    { "name": "createdAt",   "type": ["null", "string"],
+      "default": null
+    },
+    { "name": "amount",   "type": ["null", "double"],
+      "default": null
+    }
+  ]
+}
